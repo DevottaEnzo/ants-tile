@@ -1,0 +1,20 @@
+{
+  "name": "Langton's Ant Lab",
+  "short_name": "Ant Lab",
+  "description": "A little machine for Langton's ant. Flip twelve three-way switches to set the rule, turn the knob for speed, and watch the screen zoom out as the trail grows.",
+  "icons": [
+    { "src": "/icon.png", "sizes": "512x512", "purpose": "any" }
+  ],
+  "screenshots": [
+    { "src": "/screenshot.png", "sizes": "1280x720", "label": "The machine running the classic RL ant" }
+  ],
+  "sizing": {
+    "width": 380,
+    "height": 680,
+    "minWidth": 240,
+    "minHeight": 440
+  },
+  "categories": ["art", "simulation", "toy"],
+  "background_color": "#d6d2c8",
+  "theme_color": "#e9e5dc"
+}
